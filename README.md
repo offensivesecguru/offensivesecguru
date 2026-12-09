@@ -80,6 +80,19 @@ SOC log analysis simulating a real-world brute force SSH attack investigation.
 
 ---
 
+### 🟢 [uConsole Mobile Wireless Lab](https://github.com/offensivesecguru/uconsole)
+Handheld pentest/RF platform on a ClockworkPi uConsole (Raspberry Pi CM4) for **authorized** wireless security testing. Scripted tooling with a whiptail launcher (`uc`).
+
+- **WPA/WPA2 capture** with AngryOxide and hcxdumptool (PMKID/handshake → hc22000), with a whitelist so my own networks are never attacked
+- **Offline cracking** with hashcat (mode 22000); automated capture → crack pipeline that offloads to a GPU node (Apple Silicon / Metal)
+- **GPS wardriving** with Kismet, plus WiGLE and wpa-sec uploads
+- Additional RF: Meshtastic (LoRa) mesh monitoring, ADS-B / ACARS / AIS SDR decoding
+- Tools: AngryOxide, hashcat, Kismet, hcxdumptool, bettercap, Meshtastic
+
+*Only run against networks and devices I own or am authorized to test.*
+
+---
+
 ## 📊 GitHub Stats
 
 ![offensivesecguru's GitHub stats](https://github-readme-stats.vercel.app/api?username=offensivesecguru&show_icons=true&theme=dark&hide_border=true)
