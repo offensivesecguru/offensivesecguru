@@ -2,7 +2,7 @@
 
 **SOC / Incident Response** | B.S. Cybersecurity (SNHU, 2026) | U.S. Army Veteran | Active Secret Clearance
 
-I build and break things in a home lab so I can detect them in production. Thirteen years as an Army Infantry NCO (Platoon Sergeant, Drill Sergeant) taught me to work under pressure, document everything, and lead teams through chaos. I'm now applying that to blue team work: log analysis, SIEM detection, and incident response, with an offensive background (OSCP prep, HTB, Proving Grounds) that tells me what attackers actually do.
+I build and break things in a home lab so I can detect them in production. Thirteen years in the military taught me to work under pressure, document everything, and lead teams through chaos. I'm now applying that to blue team work: log analysis, SIEM detection, and incident response, with an offensive background (OSCP prep, HTB, Proving Grounds) that tells me what attackers actually do.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-marlonem5-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marlonem5)
 [![Email](https://img.shields.io/badge/Email-marlonegmich%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marlonegmich@gmail.com)
