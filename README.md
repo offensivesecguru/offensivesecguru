@@ -1,4 +1,4 @@
-# Marlone "Gato" Michaud
+# Marlone Michaud
 
 **SOC / Incident Response** | B.S. Cybersecurity (SNHU, 2026) | U.S. Army Veteran | Active Secret Clearance
 
